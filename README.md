@@ -1,7 +1,7 @@
 # BMW-Management-System
 Developed an end-to-end biomedical waste tracking and management system.
 
-**Key Features**
+## Key Features
 
 - Authentication and Role-Based Access Control
 
@@ -15,7 +15,7 @@ Developed an end-to-end biomedical waste tracking and management system.
 
 - Optimized Database Queries
 
-**Tech Stack**
+## Tech Stack
 
 - PHP
 
